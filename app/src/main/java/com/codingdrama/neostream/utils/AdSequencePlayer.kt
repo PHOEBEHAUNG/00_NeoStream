@@ -1,4 +1,4 @@
-package com.codingdrama.androidmediaplayer.utils
+package com.codingdrama.neostream.utils
 
 import android.content.Context
 import android.widget.ImageView

@@ -1,4 +1,4 @@
-package com.codingdrama.androidmediaplayer.utils
+package com.codingdrama.neostream.utils
 
 import android.content.Context
 import android.graphics.drawable.Drawable
@@ -15,6 +15,7 @@ import com.bumptech.glide.load.DataSource
 import com.bumptech.glide.load.engine.GlideException
 import com.bumptech.glide.load.resource.gif.GifDrawable
 import com.bumptech.glide.request.RequestListener
+import com.bumptech.glide.request.target.Target
 
 interface MediaCallback {
     fun onStart()
@@ -158,7 +159,7 @@ class MediaPlaybackUtil(private val context: Context) {
                 override fun onLoadFailed(
                     e: GlideException?,
                     model: Any?,
-                    target: com.bumptech.glide.request.target.Target<GifDrawable?>,
+                    target: Target<GifDrawable?>,
                     isFirstResource: Boolean
                 ): Boolean {
                     callback.onError(e ?: Exception("GIF load failed"))
@@ -168,7 +169,7 @@ class MediaPlaybackUtil(private val context: Context) {
                 override fun onResourceReady(
                     resource: GifDrawable,
                     model: Any,
-                    target: com.bumptech.glide.request.target.Target<GifDrawable?>?,
+                    target: Target<GifDrawable?>?,
                     dataSource: DataSource,
                     isFirstResource: Boolean
                 ): Boolean {

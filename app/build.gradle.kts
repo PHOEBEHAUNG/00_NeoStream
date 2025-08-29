@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.codingdrama.androidmediaplayer"
+    namespace = "com.codingdrama.neostream"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.codingdrama.androidmediaplayer"
+        applicationId = "com.codingdrama.neostream"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

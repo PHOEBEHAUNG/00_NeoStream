@@ -14,6 +14,10 @@
 local.properties
 .kotlin
 
+.gradle
+.idea
+!.idea/.gitignore
+
 /app/build
 /app/debug/*
 app/release/*

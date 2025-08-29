@@ -1,17 +1,15 @@
-package com.codingdrama.androidmediaplayer
+package com.codingdrama.neostream
 
-import android.os.Build
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import androidx.media3.common.MediaItem
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.ui.PlayerView
-import com.codingdrama.androidmediaplayer.databinding.ActivityMainBinding
-import com.codingdrama.androidmediaplayer.utils.MediaCallback
-import com.codingdrama.androidmediaplayer.utils.MediaPlaybackUtil
+import com.codingdrama.neostream.databinding.ActivityMainBinding
+import com.codingdrama.neostream.utils.MediaCallback
+import com.codingdrama.neostream.utils.MediaPlaybackUtil
 import kotlin.getValue
 
 class MainActivity : AppCompatActivity() {

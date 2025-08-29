@@ -1,4 +1,4 @@
-package com.codingdrama.androidmediaplayer
+package com.codingdrama.neostream
 
 import org.junit.Test
 

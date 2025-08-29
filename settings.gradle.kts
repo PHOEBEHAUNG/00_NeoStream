@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AndroidMediaPlayer"
+rootProject.name = "NeoStream"
 include(":app")
  
